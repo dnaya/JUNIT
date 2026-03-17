@@ -1,1 +1,14 @@
-/nbproject/
+# Carpeta de compilación
+target/
+nbproject/
+
+# Archivos compilados
+*.class
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
